@@ -3,3 +3,4 @@ email : rashidsiyab@gmail.com
 phoneno : 8695869586
 age:23
 ID : 8476
+place : kochi
